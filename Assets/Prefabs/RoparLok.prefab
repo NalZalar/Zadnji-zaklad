@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: doseg
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 30986567097690836, guid: 26f3abd79c09a2f4aaa15cab617076ca, type: 3}
+      propertyPath: hitrostPremika
+      value: 1.25
+      objectReference: {fileID: 0}
     - target: {fileID: 823869267208684386, guid: 26f3abd79c09a2f4aaa15cab617076ca, type: 3}
       propertyPath: m_Layer
       value: 7
